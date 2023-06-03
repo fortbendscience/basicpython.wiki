@@ -1,5 +1,8 @@
 Welcome to the basicpython wiki!
 
-== add more ==
+# single hash
+## double hash
+### triple hash
+
 
 
